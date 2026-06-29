@@ -1,0 +1,30 @@
+Problem 1 Pseudocode
+
+START
+INPUT num1
+INPUT num2
+PROCESS sum = num1 + num2
+DISPLAY sum
+END
+
+Problem 2 Pseudocode
+
+START
+INPUT grade
+IF grade >= 60 THEN
+DISPLAY "Passed"
+ELSE
+DISPLAY "Failed"
+END IF
+END     
+
+Problem 3 Pseudocode
+
+START
+INPUT number
+IF number >= 0 THEN
+DISPLAY "Positive"
+ELSE
+DISPLAY "Negative"
+END IF
+END  

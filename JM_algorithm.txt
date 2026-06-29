@@ -1,0 +1,26 @@
+Problem 1 Algorithm:
+
+Step 1: START.
+Step 2: INPUT num1.
+Step 3: INPUT num2.
+Step 4: PROCESS sum = num1 + num2.
+Step 5: DISPLAY sum.
+Step 6: END.
+
+Problem 2 Algorithm:
+
+Step 1: Start.
+Step 2: Ask the user to enter grade.
+Step 3: Check if grade is 60 or above.
+Step 4: If yes, display "Passed".
+Step 5: If no, display "Failed".
+Step 6: End.
+
+Problem 3 Algorithm:
+
+Step 1: Start.
+Step 2: Ask the user to enter a number. Store it as number.
+Step 3: Check if number is greater than or equal to 0.
+Step 4: If yes, display "Positive".
+Step 5: If no, display "Negative".
+Step 6: End.
